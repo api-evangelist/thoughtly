@@ -91,6 +91,12 @@ Everything profiled for Thoughtly is published on APIs.io rather than in this re
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Thoughtly Webhooks](https://apis.io/asyncapis/thoughtly/thoughtly-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -154,6 +160,15 @@ Postman and Open Collection request collections.
 - [Thoughtly agent user API](https://apis.io/collections/thoughtly/postman-thoughtly-user-api/)
 - [Thoughtly agent webhooks API](https://apis.io/collections/thoughtly/postman-thoughtly-webhooks-api/)
 
+#### Overlays (4)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Thoughtly Agent Api Phrasing Overlay](https://apis.io/overlays/thoughtly/thoughtly-agent-api-phrasing-overlay/)
+- [Thoughtly Contact Api Phrasing Overlay](https://apis.io/overlays/thoughtly/thoughtly-contact-api-phrasing-overlay/)
+- [Thoughtly User Api Phrasing Overlay](https://apis.io/overlays/thoughtly/thoughtly-user-api-phrasing-overlay/)
+- [Thoughtly Webhooks Api Phrasing Overlay](https://apis.io/overlays/thoughtly/thoughtly-webhooks-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -197,21 +212,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://docs.thoughtly.com/platform/billing)
 - [Support](https://docs.thoughtly.com/support/getting-help)
 - [Changelog](https://docs.thoughtly.com/support/changelog)
+- [Security](https://thoughtly.com/company/security)
+- [Compliance](https://trust.thoughtly.com/)
+- [Terms of service](https://thoughtly.com/terms)
+- [Privacy policy](https://thoughtly.com/privacy)
+- [Status](https://status.thoughtly.com)
 
 ## API Evangelist rating
 
-**Kin Score 44.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
+| Discoverability | 75.0 |
 | Contract quality | 59.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 48.8 |
-| Access clarity | 32.9 |
+| Access clarity | 51.1 |
 
-**Agent readiness 49.0** — agent-ready (gated down from agent-native)
+**Agent readiness 46.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -224,10 +244,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | unknown |
+| Event Surface Described | documented (partial credit) |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
@@ -236,8 +256,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.3** — Telecommunications
+**Regulatory alignment 13.3** — Telecommunications
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/thoughtly/](https://apis.io/providers/thoughtly/).
 
